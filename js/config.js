@@ -49,7 +49,7 @@ export const PROJECTS = [
     {
         name: "Saadiyat",
         tilesets: [{ assetId: 6246644 }],
-        kml: []
+        kml: [{ assetId: 6262313, styleLabels: {}, name: "Utilities" }]
     },
     {
         name: "Fountain",
